@@ -8,7 +8,7 @@
 - Repo bài nộp: https://github.com/TrungHieuPh/K5-L3L4-Track2-Day18-PhanTrungHieu-2A202603763-Data-Pipelines
 - Python, hệ điều hành và phiên bản dependency thực tế:
 
-- Commit được nộp: `a46bcf1f8fee5d37d5fb831ad61b9552ee10a981` *(commit chứa mã nguồn và các file log đã kiểm thử; file báo cáo được commit riêng sau commit này)*
+- Commit được nộp: `4d7cc54e0ccf35c7fadb9626cd50a19067e97d8e` *(commit chứa mã nguồn và các file log đã kiểm thử; file báo cáo được commit riêng sau commit này)*
 - Python, hệ điều hành và phiên bản dependency thực tế: Python `3.14.3`, `Windows-11-10.0.26200-SP0`, `pytest 8.4.2`
 
 ## 2. Tóm tắt cách làm
